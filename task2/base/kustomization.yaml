@@ -4,3 +4,5 @@ namespace: visit-counter
 resources:
   - namespace.yaml
   - mysql.yaml
+  - app-configmap.yaml
+  - app.yaml

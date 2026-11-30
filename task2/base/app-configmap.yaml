@@ -3,4 +3,4 @@ kind: ConfigMap
 metadata:
   name: app-config
 data:
-  APP_MESSAGE: "Hello from Kubernetes ConfigMap!"
+  APP_MESSAGE: "Hello from Git via Argo CD!"

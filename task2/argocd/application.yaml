@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/Akram0d/Devops-Task.git
     targetRevision: main
-    path: task2/base
+    path: task2/overlays/sealed
   destination:
     server: https://kubernetes.default.svc
     namespace: visit-counter

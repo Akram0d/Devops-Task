@@ -3,7 +3,6 @@ kind: Kustomization
 namespace: visit-counter
 resources:
   - namespace.yaml
-  - mysql-sealedsecret.yaml
   - mysql.yaml
   - app-configmap.yaml
   - app.yaml

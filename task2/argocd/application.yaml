@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: visit-counter
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Akram0d/Devops-Task.git
+    targetRevision: main
+    path: task2/base
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: visit-counter
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
